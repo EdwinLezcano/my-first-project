@@ -100,5 +100,27 @@ p {
     background-color: #7f8c8d;
 }
 
+.proyectos {
+    margin-top: 30px;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.link-proyecto {
+    display: inline-block;
+    margin: 10px;
+    padding: 15px 25px;
+    background: #3498db;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: background 0.3s;
+}
+
+.link-proyecto:hover {
+    background: #2980b9;
+}
 
 
